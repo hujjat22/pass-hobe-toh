@@ -8,7 +8,7 @@ Made for CSE-2340 (Software Development I), Mini Projects 5 and 6.
 - **Course priority:** courses are ranked High, Medium, Low or Below target.
 - **Missed class counter:** tap only when you miss a class, with undo.
 - **Final exam target:** see the marks you still need for your target total.
-- **My Notes:** add, view, edit and delete notes, set a priority, and attach a photo from the camera or gallery.
+- **My Notes:** add, view, edit and delete notes, set a priority, and attach up-to 10 photos from the camera or gallery.
 - **Dashboard:** an overview of courses and notes.
 - Works on phones and desktops.
 
