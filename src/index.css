@@ -1,0 +1,32 @@
+@import url('https://fonts.googleapis.com/css2?family=Baloo+Da+2:wght@600;800&family=DM+Sans:wght@400;500;700&display=swap');
+@import "tailwindcss";
+@theme inline {
+ --color-background:#f4f6ff; --color-foreground:#141b3d; --color-card:#fff; --color-card-foreground:#141b3d;
+ --color-primary:#1b2a8c; --color-primary-foreground:#fff; --color-secondary:#e6e9fb; --color-secondary-foreground:#141b3d;
+ --color-muted:#eceefa; --color-muted-foreground:#525a7a; --color-accent:#fff3a8; --color-accent-foreground:#141b3d;
+ --color-destructive:#c11f35; --color-border:#cdd3f0; --color-input:#aeb6e0; --color-ring:#d7263d;
+}
+body{background:var(--color-background);color:var(--color-foreground);font-family:'DM Sans',system-ui,sans-serif}
+h1,h2{font-family:'Baloo Da 2',system-ui,sans-serif}
+h1{font-size:2.3rem;font-weight:800;line-height:1.1} h2{font-size:1.25rem;font-weight:600}
+[data-slot=card]{border:2px solid #1b2a8c;border-radius:10px;box-shadow:5px 5px 0 #1b2a8c}
+[data-slot=button]{border-radius:8px;font-weight:700}
+[data-slot=input],textarea,select{background:#fff}
+.paper{background:linear-gradient(90deg,transparent 30px,#d7263d 30px 32px,transparent 32px),repeating-linear-gradient(#fff 0 31px,#cdd8ff 31px 32px);border:2px solid #1b2a8c;border-radius:10px;box-shadow:8px 8px 0 #1b2a8c}
+.paper h1{font-size:clamp(3rem,9vw,5.5rem);color:#1b2a8c}
+.stamp{align-self:start;transform:rotate(-7deg);border:3px double currentColor;border-radius:6px;padding:0 8px;color:#17804a;white-space:nowrap;font-family:'Baloo Da 2',sans-serif}
+.r0 .stamp,.r1 .stamp{color:#c11f35}
+.r2 .stamp{color:#9a6200}
+.r0,.r1{background:#fff5f6}
+body{background:radial-gradient(#c5cdf5 1px,transparent 1px) 0 0/22px 22px,#f5f7ff}
+[data-slot=card]{border:1px solid #d5daf5;border-radius:20px;box-shadow:0 18px 40px -22px #1b2a8c88}
+[data-slot=input],textarea,select{border-radius:12px}
+[data-slot=input]:focus,textarea:focus,select:focus{outline:3px solid #ffd84d}
+.ruled{line-height:32px;background:repeating-linear-gradient(transparent 0 31px,#dfe4fb 31px 32px)}
+.paper{border-radius:20px}
+.script [data-slot=card],.tile{border:2px solid #1b2a8c;border-radius:10px;box-shadow:5px 5px 0 #1b2a8c}
+.script [data-slot=card].course{border-left-width:8px}
+.script [data-slot=card].r0,.script [data-slot=card].r1{border-left-color:#c11f35}
+.script [data-slot=card].r2{border-left-color:#e59a00}
+.script [data-slot=card].r3{border-left-color:#17804a}
+.paper{border-radius:10px}
